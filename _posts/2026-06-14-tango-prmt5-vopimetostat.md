@@ -7,7 +7,7 @@ author: Anran Chen
 canonical_url: "[https://substack.com/@iswtcommunity/p-201878901#%C2%A7tangos-92-orr-and-the-prmt5-revival-what-the-data-does-and-doesnt-settle](https://iswtcommunity.substack.com/p/conversation-with-eli-lillys-top)"
 ---
 
-> Originally published on Substack by [Asian Biotechies In A Bar](https://asianbiotechiesinabar.substack.com/p/conversation-with-eli-lillys-top) on June 14, 2026.
+> Originally published on Substack by [Asian Biotechies In A Bar](https://iswtcommunity.substack.com/p/conversation-with-eli-lillys-top) on June 14, 2026.
 
 On Monday, Tango Therapeutics (TNGX) posted one of the highest early response rates metastatic pancreatic ductal adenocarcinoma (PDAC) has produced: a 92% objective response rate for its PRMT5 inhibitor vopimetostat added to Revolution Medicines' daraxonrasib. The cohort is tiny (11 of 12), but it's the best Phase 1 ORR PDAC has shown.
 
